@@ -23,8 +23,8 @@ class Solution:
         while curr: # original node
         # mp[OG node] ===> value
         # valueNode
-            mp[curr].next = mp[curr.next]
-            mp[curr].random = mp[curr.random]
+            mp[curr].next = mp.get(curr.next)
+            mp[curr].random = mp.get(curr.random)
             curr = curr.next
         return mp[head]
 
