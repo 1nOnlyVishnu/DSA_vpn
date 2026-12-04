@@ -11,7 +11,7 @@ class Solution:
     def copyRandomList(self, head: 'Optional[Node]') -> 'Optional[Node]':
         if not head:
             return None
-        mp = {None:None}
+        mp = {}
         curr = head
         while curr:
             # key     : value
